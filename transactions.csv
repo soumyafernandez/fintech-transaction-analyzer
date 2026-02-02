@@ -1,0 +1,6 @@
+user,amount,status
+A,100,Success
+B,200,Failed
+C,150,Success
+D,100,Success
+E,300,Failed
